@@ -1,6 +1,6 @@
-[![make.fun competition](https://make.fun/badge/best-survival-game-20261130-2200/ovokai/survival-game-20261130-v2/competition.svg)](https://make.fun/c/best-survival-game-20261130-2200)
-[![rank](https://make.fun/badge/best-survival-game-20261130-2200/ovokai/survival-game-20261130-v2/rank.svg)](https://make.fun/c/best-survival-game-20261130-2200)
-[![reward](https://make.fun/badge/best-survival-game-20261130-2200/ovokai/survival-game-20261130-v2/reward.svg)](https://make.fun/c/best-survival-game-20261130-2200)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/ovokai/survival-game-20261130-v2/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/ovokai/survival-game-20261130-v2/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
 
 # Ash: Survive the Long Night
 
